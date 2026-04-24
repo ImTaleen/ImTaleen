@@ -1,4 +1,4 @@
-# Hi there, I'm Taleen Sami Almalki! 
+# Hi there, I'm Taleen Almalki! 
 
 ### 📊 Statistics & Data Science Student | Imam Abdulrahman Bin Faisal University
 I am a motivated student driven by analytical thinking and statistical methods. I specialize in turning complex data into impactful insights and building AI-driven solutions to support data-driven decisions.
