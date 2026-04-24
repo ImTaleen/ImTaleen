@@ -13,14 +13,6 @@ I am a motivated student driven by analytical thinking and statistical methods. 
 
 ---
 
-### 🚀 Featured Projects
-* **Planetary Sounds Modeling (NASA Data):**
-  * Converted planetary electromagnetic wave data from NASA into audible sound using Python and differential equations.
-* **Cosmetic Chemical Awareness:**
-  * Analyzed chemical ingredients in personal care products using Python (Google Colab) to enhance consumer awareness through data visualization.
-
----
-
 ### 🛠 Technical Toolbox
 * **Languages:** Python, R, SQL, MATLAB.
 * **Data Science:** Pandas, NumPy, Matplotlib.
